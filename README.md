@@ -1,12 +1,8 @@
-# Salam 🤝
-
 [RESUME](https://docs.google.com/document/d/1PVYtZArJdHwW9TAX3lf8tHeDizbrCXukz_q9uflzIf0/edit?usp=sharing)
 
-- Senior Software Engineer with 7 years of experience, 6 years of Node.js backend, 2 years of Data Engineering, Python and React
-- Wrote [Pechkin](https://github.com/rafasofizada/pechkin), a modern, asynchronous, flexible and configurable Node.js library for handling file uploads; a (better, imo) alternative to Multer and Formidable.
+- Senior Software Engineer with 7 years of experience, 5 years of Node.js backend, 3 years of Data Engineering, 2 of Python, some Rust
+- Last job: Wincent, an EU HFT fund
+- Working on [Dequery](https://dequery.io) – a debugger for SQL. [HackerNews](https://news.ycombinator.com/item?id=43815778) thread, 100+ developers in waitlist. Made this before AI agents were a thing.
+- Wrote [Pechkin](https://github.com/rafasofizada/pechkin), a modern, asynchronous, flexible and configurable Node.js library for handling file uploads; a better alternative to Multer and Formidable.
 - 2x Software Engineering Intern at <p><img src="https://user-images.githubusercontent.com/19387589/206187602-2aaad54d-e014-418e-a121-8c483b13bb72.png" height="60" /></p>
-  - 🌆 Boston, 2020 – Dramatically improved performance and simplified of several key featurs in a browser-based **graph visualization tool**, that handled graphs with thousands of (possibly nested) nodes. <p><img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Google_Cloud_Network_Topology_-_External_Load_Balancer_Architecture.png" height="150" /></p>
-  - 🏙 London, 2021 – Decreased load on a key Fitbit developer tool by `XY%` by designing and developing its local desktop version and a CLI tool.
 - Found a [bug](https://github.com/microsoft/TypeScript/issues/42264#issue-782488160) and submitted a [pull request](https://github.com/microsoft/TypeScript/pull/45810) to <p><img src="https://user-images.githubusercontent.com/19387589/206193677-a101a561-3ad4-4426-a1f9-04d3490ab1e5.png" height="60"/></p>
-
-Currently, I'm trying to escape unfulfilling enterprise apps and find an area of programming where I can be both challenged technically and really improve people's lives for the better. I prefer not to include social media, addictive games, speculation instruments and other cheap entertainment tools in that category.
